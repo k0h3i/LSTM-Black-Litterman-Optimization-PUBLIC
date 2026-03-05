@@ -1,0 +1,286 @@
+{
+  "path_style": "project_relative_v1",
+  "dataset": "panel_with_macro",
+  "universe": "equity",
+  "symbols_file_path": "configs/us_equity_symbols_top300.txt",
+  "symbols_file_canonical_path": "configs/us_equity_symbols_top300.txt",
+  "symbols_file_sha1": "46cb8429e3710e47ef38cc64abe7a3cb0cd7ce3a",
+  "symbols_count": 300,
+  "data_version": "2026-02-20",
+  "output": "curated/equity/panel_with_macro.parquet",
+  "n_rows": 1869706,
+  "n_cols": 29,
+  "n_symbols": 300,
+  "date_min": "1994-11-30T00:00:00",
+  "date_max": "2026-02-20T00:00:00",
+  "macro_included_in_panel": true,
+  "macro_lag_trading_days": 1,
+  "macro_cols_available": [
+    "bc10_year",
+    "bc1_year",
+    "bc2_year",
+    "bc30_year",
+    "bc3_month",
+    "bc5_year",
+    "bc6_month",
+    "d_bc10_year",
+    "d_bc2_year",
+    "d_bc30_year",
+    "d_bc3_month",
+    "d_spread_10y_2y",
+    "d_spread_10y_3m",
+    "spread_10y_2y",
+    "spread_10y_3m",
+    "spread_30y_10y",
+    "spread_5y_2y",
+    "vix__vix_close",
+    "vix__vix_d_close",
+    "vix__vix_log_return_1d"
+  ],
+  "macro_source_paths": {
+    "treasury_features": "staging/macro/treasury_features.parquet",
+    "vix_fred": "staging/macro/vix_fred.parquet"
+  },
+  "macro_lag_nan_introduced_by_column": {
+    "treasury_features": {
+      "bc3_month": 1,
+      "bc6_month": 1,
+      "bc1_year": 1,
+      "bc2_year": 1,
+      "bc5_year": 1,
+      "bc10_year": 1,
+      "bc30_year": 1,
+      "spread_10y_2y": 1,
+      "spread_10y_3m": 1,
+      "spread_30y_10y": 1,
+      "spread_5y_2y": 1,
+      "d_bc3_month": 1,
+      "d_bc2_year": 1,
+      "d_bc10_year": 1,
+      "d_bc30_year": 1,
+      "d_spread_10y_2y": 1,
+      "d_spread_10y_3m": 1
+    },
+    "vix_fred": {
+      "vix__vix_close": 1,
+      "vix__vix_log_return_1d": 1,
+      "vix__vix_d_close": 1
+    }
+  },
+  "with_macro": true,
+  "macro_lag": 1,
+  "macro_min_coverage": 0.95,
+  "macro_columns": [
+    "bc10_year",
+    "bc1_year",
+    "bc2_year",
+    "bc30_year",
+    "bc3_month",
+    "bc5_year",
+    "bc6_month",
+    "d_bc10_year",
+    "d_bc2_year",
+    "d_bc30_year",
+    "d_bc3_month",
+    "d_spread_10y_2y",
+    "d_spread_10y_3m",
+    "spread_10y_2y",
+    "spread_10y_3m",
+    "spread_30y_10y",
+    "spread_5y_2y",
+    "vix__vix_close",
+    "vix__vix_d_close",
+    "vix__vix_log_return_1d"
+  ],
+  "macro_min_column_coverage": 0.9999112159879682,
+  "macro_column_coverage": {
+    "bc10_year": 0.9999112159879682,
+    "bc1_year": 0.9999112159879682,
+    "bc2_year": 0.9999112159879682,
+    "bc30_year": 0.9999112159879682,
+    "bc3_month": 0.9999112159879682,
+    "bc5_year": 0.9999112159879682,
+    "bc6_month": 0.9999112159879682,
+    "d_bc10_year": 0.9999112159879682,
+    "d_bc2_year": 0.9999112159879682,
+    "d_bc30_year": 0.9999112159879682,
+    "d_bc3_month": 0.9999112159879682,
+    "d_spread_10y_2y": 0.9999112159879682,
+    "d_spread_10y_3m": 0.9999112159879682,
+    "spread_10y_2y": 0.9999112159879682,
+    "spread_10y_3m": 0.9999112159879682,
+    "spread_30y_10y": 0.9999112159879682,
+    "spread_5y_2y": 0.9999112159879682,
+    "vix__vix_close": 0.9999112159879682,
+    "vix__vix_d_close": 0.9999112159879682,
+    "vix__vix_log_return_1d": 0.9999112159879682
+  },
+  "macro_ffill_stats": {
+    "treasury_features": {
+      "bc3_month": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc6_month": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc1_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc2_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc5_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc10_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "bc30_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "spread_10y_2y": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "spread_10y_3m": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "spread_30y_10y": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "spread_5y_2y": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_bc3_month": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_bc2_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_bc10_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_bc30_year": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_spread_10y_2y": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "d_spread_10y_3m": {
+        "pre_missing_rate": 0.00750827182489183,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00750827182489183,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      }
+    },
+    "vix_fred": {
+      "vix__vix_close": {
+        "pre_missing_rate": 0.00025451768897938407,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.00025451768897938407,
+        "pre_nan_streak_max": 1,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 1
+      },
+      "vix__vix_log_return_1d": {
+        "pre_missing_rate": 0.032832781878340545,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.032832781878340545,
+        "pre_nan_streak_max": 2,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 2
+      },
+      "vix__vix_d_close": {
+        "pre_missing_rate": 0.032832781878340545,
+        "post_missing_rate": 0.0,
+        "ffill_fill_rate": 0.032832781878340545,
+        "pre_nan_streak_max": 2,
+        "post_nan_streak_max": 0,
+        "ffill_streak_max": 2
+      }
+    }
+  },
+  "fx_symbols": null,
+  "join_vix_fred": true
+}

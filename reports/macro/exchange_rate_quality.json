@@ -1,0 +1,18 @@
+{
+  "path_style": "project_relative_v1",
+  "table": "exchange_rate",
+  "source": "data/exchange_rate.parquet",
+  "output": "staging/macro/exchange_rate.parquet",
+  "n_rows": 236151,
+  "n_symbols": 42,
+  "date_min": "1996-10-30T00:00:00",
+  "date_max": "2026-02-20T00:00:00",
+  "columns": [
+    "symbol",
+    "date",
+    "open",
+    "close",
+    "high",
+    "low"
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "path_style": "project_relative_v1",
+    "fold": 1,
+    "split_label": "wf_ratio_k01",
+    "train_start": "1997-07-30",
+    "train_end": "2014-10-03",
+    "val_start": "2014-10-06",
+    "val_end": "2018-06-11",
+    "test_start": "2018-06-12",
+    "test_end": "2022-02-11",
+    "eligible_count": 6177,
+    "train_count": 4324,
+    "val_count": 927,
+    "test_count": 926,
+    "ratio_used": [
+      70,
+      15,
+      15
+    ],
+    "ratio_realized": [
+      0.7000161890885543,
+      0.15007285089849443,
+      0.14991096001295126
+    ],
+    "spec_path": "configs/splits/wf_ratio_k01.json"
+  },
+  {
+    "path_style": "project_relative_v1",
+    "fold": 2,
+    "split_label": "wf_ratio_k02",
+    "train_start": "1997-07-30",
+    "train_end": "2015-06-17",
+    "val_start": "2015-06-18",
+    "val_end": "2019-04-16",
+    "test_start": "2019-04-17",
+    "test_end": "2023-02-14",
+    "eligible_count": 6429,
+    "train_count": 4500,
+    "val_count": 964,
+    "test_count": 965,
+    "ratio_used": [
+      70,
+      15,
+      15
+    ],
+    "ratio_realized": [
+      0.6999533364442371,
+      0.14994555918494323,
+      0.15010110437081972
+    ],
+    "spec_path": "configs/splits/wf_ratio_k02.json"
+  },
+  {
+    "path_style": "project_relative_v1",
+    "fold": 3,
+    "split_label": "wf_ratio_k03",
+    "train_start": "1997-07-30",
+    "train_end": "2016-03-01",
+    "val_start": "2016-03-02",
+    "val_end": "2020-02-24",
+    "test_start": "2020-02-25",
+    "test_end": "2024-02-15",
+    "eligible_count": 6681,
+    "train_count": 4677,
+    "val_count": 1002,
+    "test_count": 1002,
+    "ratio_used": [
+      70,
+      15,
+      15
+    ],
+    "ratio_realized": [
+      0.7000449034575662,
+      0.14997754827121687,
+      0.14997754827121687
+    ],
+    "spec_path": "configs/splits/wf_ratio_k03.json"
+  },
+  {
+    "path_style": "project_relative_v1",
+    "fold": 4,
+    "split_label": "wf_ratio_k04",
+    "train_start": "1997-07-30",
+    "train_end": "2016-11-08",
+    "val_start": "2016-11-09",
+    "val_end": "2020-12-28",
+    "test_start": "2020-12-29",
+    "test_end": "2025-02-19",
+    "eligible_count": 6933,
+    "train_count": 4853,
+    "val_count": 1040,
+    "test_count": 1040,
+    "ratio_used": [
+      70,
+      15,
+      15
+    ],
+    "ratio_realized": [
+      0.6999855762296264,
+      0.1500072118851868,
+      0.1500072118851868
+    ],
+    "spec_path": "configs/splits/wf_ratio_k04.json"
+  },
+  {
+    "path_style": "project_relative_v1",
+    "fold": 5,
+    "split_label": "wf_ratio_k05",
+    "train_start": "1997-07-30",
+    "train_end": "2017-07-25",
+    "val_start": "2017-07-26",
+    "val_end": "2021-11-03",
+    "test_start": "2021-11-04",
+    "test_end": "2026-02-20",
+    "eligible_count": 7185,
+    "train_count": 5030,
+    "val_count": 1078,
+    "test_count": 1077,
+    "ratio_used": [
+      70,
+      15,
+      15
+    ],
+    "ratio_realized": [
+      0.7000695894224078,
+      0.1500347947112039,
+      0.1498956158663883
+    ],
+    "spec_path": "configs/splits/wf_ratio_k05.json"
+  }
+]

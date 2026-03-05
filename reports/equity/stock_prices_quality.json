@@ -1,0 +1,24 @@
+{
+  "path_style": "project_relative_v1",
+  "table": "stock_prices",
+  "universe": "equity",
+  "symbols_file_path": "configs/us_equity_symbols_top300.txt",
+  "symbols_file_canonical_path": "configs/us_equity_symbols_top300.txt",
+  "symbols_file_sha1": "46cb8429e3710e47ef38cc64abe7a3cb0cd7ce3a",
+  "symbols_count": 300,
+  "data_version": "2026-02-20",
+  "source": "data/stock_prices.parquet",
+  "output": "staging/equity/stock_prices.parquet",
+  "duplicates_removed": 0,
+  "n_rows": 1869706,
+  "n_symbols": 300,
+  "date_min": "1994-11-30T00:00:00",
+  "date_max": "2026-02-20T00:00:00",
+  "null_rates": {
+    "open": 0.0,
+    "close": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "volume": 0.0
+  }
+}

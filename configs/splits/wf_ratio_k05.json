@@ -1,0 +1,14 @@
+{
+  "spec_version": "1.0",
+  "calendar": "panel_index",
+  "protocol_tag": "walkforward_ratio_anchor",
+  "split_label": "wf_ratio_k05",
+  "windows": {
+    "train_start": "1997-07-30",
+    "train_end": "2017-07-25",
+    "val_start": "2017-07-26",
+    "val_end": "2021-11-03",
+    "test_start": "2021-11-04",
+    "test_end": "2026-02-20"
+  }
+}

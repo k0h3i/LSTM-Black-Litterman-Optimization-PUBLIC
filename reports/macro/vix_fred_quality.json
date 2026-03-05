@@ -1,0 +1,20 @@
+{
+  "path_style": "project_relative_v1",
+  "table": "vix_fred",
+  "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+  "output": "staging/macro/vix_fred.parquet",
+  "n_rows": 9433,
+  "date_min": "1990-01-02T00:00:00",
+  "date_max": "2026-02-26T00:00:00",
+  "null_rates": {
+    "vix_close": 0.031909254743983886,
+    "vix_log_return_1d": 0.0632884554224531,
+    "vix_d_close": 0.0632884554224531
+  },
+  "raw_columns": [
+    "date",
+    "vix_close",
+    "vix_log_return_1d",
+    "vix_d_close"
+  ]
+}

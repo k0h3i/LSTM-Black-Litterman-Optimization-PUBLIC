@@ -1,0 +1,23 @@
+{
+  "path_style": "project_relative_v1",
+  "table": "daily_treasury_yield",
+  "source": "data/daily_treasury_yield.parquet",
+  "output": "staging/macro/daily_treasury_yield.parquet",
+  "n_rows": 9040,
+  "date_min": "1990-01-02T00:00:00",
+  "date_max": "2026-02-20T00:00:00",
+  "columns": [
+    "date",
+    "bc1_month",
+    "bc2_month",
+    "bc3_month",
+    "bc6_month",
+    "bc1_year",
+    "bc2_year",
+    "bc3_year",
+    "bc5_year",
+    "bc7_year",
+    "bc10_year",
+    "bc30_year"
+  ]
+}
